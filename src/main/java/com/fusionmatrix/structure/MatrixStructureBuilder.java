@@ -287,8 +287,8 @@ public final class MatrixStructureBuilder {
         }
         double r = tier + 0.8;
         for (int i = 0; i < 6; i++) {
-            double theta = level.random.nextDouble() * Math.PI * 2.0;
-            double phi = Math.acos(2.0 * level.random.nextDouble() - 1.0);
+            double theta = Math.random() * Math.PI * 2.0;
+            double phi = Math.acos(2.0 * Math.random() - 1.0);
             double px = cx + r * Math.sin(phi) * Math.cos(theta);
             double py = cy + r * Math.cos(phi);
             double pz = cz + r * Math.sin(phi) * Math.sin(theta);
