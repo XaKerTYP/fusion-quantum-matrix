@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "fusionmatrix",
+  "version": "${version}",
+  "name": "Fusion Quantum Matrix",
+  "description": "Quantum Energy Core, Containment Pylons, Capacitor Battery Towers, Generator-style GUI with Schematic Hologram, Team Reborn Energy API, and Dynamic Growing Core Sphere.",
+  "authors": [
+    "Arseniy"
+  ],
+  "license": "MIT",
+  "icon": "assets/fusionmatrix/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.fusionmatrix.FusionMatrixMod"
+    ],
+    "client": [
+      "com.fusionmatrix.client.FusionMatrixClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "techreborn": "*"
+  }
+}

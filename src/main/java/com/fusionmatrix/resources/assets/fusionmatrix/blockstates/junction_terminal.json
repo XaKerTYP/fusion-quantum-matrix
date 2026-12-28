@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "fusionmatrix:block/junction_terminal"
+    }
+  }
+}

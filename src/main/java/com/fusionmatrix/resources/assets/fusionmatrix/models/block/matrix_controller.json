@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "fusionmatrix:block/matrix_controller_top",
+    "bottom": "fusionmatrix:block/pylon_frame",
+    "side": "fusionmatrix:block/matrix_controller"
+  }
+}
