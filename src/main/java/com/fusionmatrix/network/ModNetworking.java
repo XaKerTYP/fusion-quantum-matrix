@@ -17,7 +17,7 @@ public final class ModNetworking {
             ServerPlayer player = context.player();
             context.server().execute(() -> {
                 if (!(player.level() instanceof ServerLevel serverLevel)) return;
-                if (player.distanceToSqr(payload.pos().getCenter()) > 100.0) return;
+                if (player.distanceToSqr(payload.pos().getX() + 0.5, payload.pos().getY() + 0.5, payload.pos().getZ() + 0.5) > 100.0) return;
                 if (serverLevel.getBlockEntity(payload.pos()) instanceof MatrixControllerBlockEntity controller) {
                     controller.handleClientAction(serverLevel, player, payload.action());
                 }
